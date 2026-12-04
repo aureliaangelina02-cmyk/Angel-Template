@@ -746,3 +746,17 @@ Materi ini merangkum topik uji z dan uji t untuk satu dan dua sampel (one-sample
 • Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences (2nd ed.). Lawrence Erlbaum.
 
 • Dokumentasi resmi R: ?t.test, ?qt, ?qqnorm, ?sleep, ?ToothGrowth (dapat diakses langsung di R/RStudio).
+
+## Interpretasi Pemahaman Pribadi
+
+1. **Uji z dan uji t** digunakan untuk membandingkan rata-rata data dan melihat apakah ada perbedaan yang benar-benar berarti atau hanya terjadi karena kebetulan dari sampel.
+2. **Pemilihan uji harus disesuaikan dengan bentuk datanya.** Kalau membandingkan satu kelompok dengan angka tertentu, gunakan uji satu sampel. Kalau membandingkan dua kelompok berbeda, gunakan uji independen. Kalau orang yang sama diukur dua kali, gunakan uji berpasangan.
+3. **Uji z biasanya digunakan saat standar deviasi populasi diketahui atau jumlah sampelnya sangat besar.** Sedangkan uji t lebih sering digunakan karena biasanya standar deviasi populasi tidak diketahui.
+4. **Distribusi t lebih cocok untuk sampel kecil** karena memperhitungkan ketidakpastian dalam memperkirakan standar deviasi. Jadi, jangan asal menggunakan uji z kalau jumlah sampelnya sedikit.
+5. **Sebelum melakukan uji t, kita perlu memeriksa beberapa asumsi**, seperti data yang independen dan normalitas. Pemeriksaannya bisa dibantu dengan histogram, boxplot, dan QQ-plot.
+6. **Uji t independen digunakan untuk membandingkan dua kelompok yang berbeda.** Ada metode pooled dan Welch, tetapi Welch lebih aman digunakan karena tidak mengharuskan varians kedua kelompok sama.
+7. **Uji t berpasangan digunakan untuk membandingkan dua kondisi dari orang atau objek yang sama**, misalnya nilai sebelum dan sesudah pelatihan. Dengan cara ini, perubahan setiap orang bisa dilihat lebih jelas.
+8. **P-value membantu kita melihat kuat atau tidaknya bukti terhadap hipotesis nol.** Kalau p-value lebih kecil dari 0,05, biasanya hasilnya dianggap signifikan. Tapi kalau lebih besar, bukan berarti tidak ada pengaruh sama sekali, melainkan bukti yang didapat belum cukup.
+9. **Hasil pengujian juga perlu dilihat dari besar efek dan selang kepercayaan.** Jadi, kita bukan cuma tahu hasilnya signifikan atau tidak, tetapi juga bisa melihat seberapa besar perbedaannya dan perkiraan rentang nilainya.
+10. **Dalam R, pengujian bisa dilakukan dengan fungsi&#x20;**`t.test()` sesuai jenis datanya. Yang paling penting, kita harus memilih metode yang tepat, membaca hasilnya dengan benar, dan tidak langsung menarik kesimpulan tanpa melihat kondisi datanya.
+
