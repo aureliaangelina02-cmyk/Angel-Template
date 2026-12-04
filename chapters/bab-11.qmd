@@ -656,26 +656,16 @@ Soal D. Seorang peneliti mengukur waktu reaksi 15 peserta dengan dan tanpa kafei
 ## Kesalahan Umum dalam Uji z dan Uji t
 
 1. Menganalisis data berpasangan sebagai independen – kehilangan kepekaan besar; efek nyata tampak tidak signifikan.
-
 2. Menganalisis data independen sebagai berpasangan – hanya karena jumlah datanya sama, bukan karena ada hubungan alami antarpasangan.
-
 3. Memakai z untuk sampel kecil dengan 𝜎 tidak diketahui – kesalahan Tipe I lebih besar dari 𝛼.
-
 4. Memaksakan uji pooled saat varians berbeda – gunakan Welch (bawaan t.test()).
-
 5. Mengabaikan pemeriksaan asumsi untuk sampel kecil – outlier dan kemencengan
 dapat merusak uji t pada 𝑛 kecil.
-
 6. Lupa mengatur alternative – t.test() bawaannya dua arah; hipotesis satu arah harus dinyatakan (dan ditetapkan sebelum melihat data).
-
 7. Tertukar urutan kelompok pada t.test(x, y) – tanda selisih dan arah alternative mengikuti 𝑥 − 𝑦.
-
 8. Hanya melaporkan p-value – sertakan selisih, CI, dan Cohen’s d.
-
 9. Menyimpulkan sebab-akibat dari perbandingan kelompok yang tidak diacak – waspadai confounding.
-
 10. Menyimpulkan efek pelatihan dari desain pre-post tanpa kelompok kontrol – kenaikan bisa karena efek belajar tes atau faktor waktu.
-
 11. Membandingkan post-test antarkelompok tanpa memperhitungkan skor awal –
 gunakan gain atau metode yang mengendalikan skor awal.
 
@@ -722,15 +712,10 @@ gunakan gain atau metode yang mengendalikan skor awal.
 ## Rangkuman dan Kesimpulan
 
 1. Pilih uji dari desain data: satu kelompok vs angka acuan (satu sampel), dua kelompok berbeda (independen), atau dua pengukuran pada unit yang sama (berpasangan).
-
 2. Uji z dipakai bila 𝜎 diketahui atau sampel sangat besar; uji t adalah pilihan bawaan ketika 𝜎 ditaksir dari data.
-
 3. Distribusi t berekor lebih tebal daripada normal pada sampel kecil; memakai nilai kritis z untuk sampel kecil menggelembungkan kesalahan Tipe I.
-
 4. Uji t independen: gunakan Welch sebagai bawaan; uji pooled dapat menyesatkan bila varians dan ukuran kelompok berbeda.
-
 5. Uji t berpasangan menganalisis selisih dan menghilangkan variasi antarindividu, sehingga jauh lebih peka – tetapi hanya sah bila datanya benar-benar berpasangan.
-
 6. Laporkan secara lengkap: statistik uji, df, p-value, selisih dengan CI, besar efek, dan kesimpulan dalam konteks – beserta keterbatasan desain.
 
 Jembatan ke sesi berikutnya: uji t hanya membandingkan dua mean. Bagaimana jika ada tiga kelompok atau lebih – misalnya enam jenis pakan pada chickwts? Melakukan banyak uji t berpasangan menggelembungkan kesalahan Tipe I (ingat uji berganda). Pertemuan 12 memperkenalkan uji F dan One-Way ANOVA sebagai solusinya.

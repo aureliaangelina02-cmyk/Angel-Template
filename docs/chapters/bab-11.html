@@ -1402,17 +1402,17 @@ mean of x
 <section id="kesalahan-umum-dalam-uji-z-dan-uji-t" class="level2" data-number="3.10">
 <h2 data-number="3.10" class="anchored" data-anchor-id="kesalahan-umum-dalam-uji-z-dan-uji-t"><span class="header-section-number">3.10</span> Kesalahan Umum dalam Uji z dan Uji t</h2>
 <ol type="1">
-<li><p>Menganalisis data berpasangan sebagai independen – kehilangan kepekaan besar; efek nyata tampak tidak signifikan.</p></li>
-<li><p>Menganalisis data independen sebagai berpasangan – hanya karena jumlah datanya sama, bukan karena ada hubungan alami antarpasangan.</p></li>
-<li><p>Memakai z untuk sampel kecil dengan 𝜎 tidak diketahui – kesalahan Tipe I lebih besar dari 𝛼.</p></li>
-<li><p>Memaksakan uji pooled saat varians berbeda – gunakan Welch (bawaan t.test()).</p></li>
-<li><p>Mengabaikan pemeriksaan asumsi untuk sampel kecil – outlier dan kemencengan dapat merusak uji t pada 𝑛 kecil.</p></li>
-<li><p>Lupa mengatur alternative – t.test() bawaannya dua arah; hipotesis satu arah harus dinyatakan (dan ditetapkan sebelum melihat data).</p></li>
-<li><p>Tertukar urutan kelompok pada t.test(x, y) – tanda selisih dan arah alternative mengikuti 𝑥 − 𝑦.</p></li>
-<li><p>Hanya melaporkan p-value – sertakan selisih, CI, dan Cohen’s d.</p></li>
-<li><p>Menyimpulkan sebab-akibat dari perbandingan kelompok yang tidak diacak – waspadai confounding.</p></li>
-<li><p>Menyimpulkan efek pelatihan dari desain pre-post tanpa kelompok kontrol – kenaikan bisa karena efek belajar tes atau faktor waktu.</p></li>
-<li><p>Membandingkan post-test antarkelompok tanpa memperhitungkan skor awal – gunakan gain atau metode yang mengendalikan skor awal.</p></li>
+<li>Menganalisis data berpasangan sebagai independen – kehilangan kepekaan besar; efek nyata tampak tidak signifikan.</li>
+<li>Menganalisis data independen sebagai berpasangan – hanya karena jumlah datanya sama, bukan karena ada hubungan alami antarpasangan.</li>
+<li>Memakai z untuk sampel kecil dengan 𝜎 tidak diketahui – kesalahan Tipe I lebih besar dari 𝛼.</li>
+<li>Memaksakan uji pooled saat varians berbeda – gunakan Welch (bawaan t.test()).</li>
+<li>Mengabaikan pemeriksaan asumsi untuk sampel kecil – outlier dan kemencengan dapat merusak uji t pada 𝑛 kecil.</li>
+<li>Lupa mengatur alternative – t.test() bawaannya dua arah; hipotesis satu arah harus dinyatakan (dan ditetapkan sebelum melihat data).</li>
+<li>Tertukar urutan kelompok pada t.test(x, y) – tanda selisih dan arah alternative mengikuti 𝑥 − 𝑦.</li>
+<li>Hanya melaporkan p-value – sertakan selisih, CI, dan Cohen’s d.</li>
+<li>Menyimpulkan sebab-akibat dari perbandingan kelompok yang tidak diacak – waspadai confounding.</li>
+<li>Menyimpulkan efek pelatihan dari desain pre-post tanpa kelompok kontrol – kenaikan bisa karena efek belajar tes atau faktor waktu.</li>
+<li>Membandingkan post-test antarkelompok tanpa memperhitungkan skor awal – gunakan gain atau metode yang mengendalikan skor awal.</li>
 </ol>
 </section>
 <section id="cheat-sheet-fungsi-r-yang-digunakan" class="level2" data-number="3.11">
@@ -1572,12 +1572,12 @@ mean of x
 <section id="rangkuman-dan-kesimpulan" class="level2" data-number="3.13">
 <h2 data-number="3.13" class="anchored" data-anchor-id="rangkuman-dan-kesimpulan"><span class="header-section-number">3.13</span> Rangkuman dan Kesimpulan</h2>
 <ol type="1">
-<li><p>Pilih uji dari desain data: satu kelompok vs angka acuan (satu sampel), dua kelompok berbeda (independen), atau dua pengukuran pada unit yang sama (berpasangan).</p></li>
-<li><p>Uji z dipakai bila 𝜎 diketahui atau sampel sangat besar; uji t adalah pilihan bawaan ketika 𝜎 ditaksir dari data.</p></li>
-<li><p>Distribusi t berekor lebih tebal daripada normal pada sampel kecil; memakai nilai kritis z untuk sampel kecil menggelembungkan kesalahan Tipe I.</p></li>
-<li><p>Uji t independen: gunakan Welch sebagai bawaan; uji pooled dapat menyesatkan bila varians dan ukuran kelompok berbeda.</p></li>
-<li><p>Uji t berpasangan menganalisis selisih dan menghilangkan variasi antarindividu, sehingga jauh lebih peka – tetapi hanya sah bila datanya benar-benar berpasangan.</p></li>
-<li><p>Laporkan secara lengkap: statistik uji, df, p-value, selisih dengan CI, besar efek, dan kesimpulan dalam konteks – beserta keterbatasan desain.</p></li>
+<li>Pilih uji dari desain data: satu kelompok vs angka acuan (satu sampel), dua kelompok berbeda (independen), atau dua pengukuran pada unit yang sama (berpasangan).</li>
+<li>Uji z dipakai bila 𝜎 diketahui atau sampel sangat besar; uji t adalah pilihan bawaan ketika 𝜎 ditaksir dari data.</li>
+<li>Distribusi t berekor lebih tebal daripada normal pada sampel kecil; memakai nilai kritis z untuk sampel kecil menggelembungkan kesalahan Tipe I.</li>
+<li>Uji t independen: gunakan Welch sebagai bawaan; uji pooled dapat menyesatkan bila varians dan ukuran kelompok berbeda.</li>
+<li>Uji t berpasangan menganalisis selisih dan menghilangkan variasi antarindividu, sehingga jauh lebih peka – tetapi hanya sah bila datanya benar-benar berpasangan.</li>
+<li>Laporkan secara lengkap: statistik uji, df, p-value, selisih dengan CI, besar efek, dan kesimpulan dalam konteks – beserta keterbatasan desain.</li>
 </ol>
 <p>Jembatan ke sesi berikutnya: uji t hanya membandingkan dua mean. Bagaimana jika ada tiga kelompok atau lebih – misalnya enam jenis pakan pada chickwts? Melakukan banyak uji t berpasangan menggelembungkan kesalahan Tipe I (ingat uji berganda). Pertemuan 12 memperkenalkan uji F dan One-Way ANOVA sebagai solusinya.</p>
 </section>
