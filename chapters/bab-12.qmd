@@ -350,7 +350,7 @@ Konteks: Seorang peternak ingin mengetahui apakah jenis pakan memengaruhi berat 
 ```{r}
 ck <- chickwts
 ck$feed <- reorder(ck$feed, ck$weight, FUN = median)
-kable(do.call(rbind, tapply(ck$weight, ck$feed, function(v)
+knitr::kable(do.call(rbind, tapply(ck$weight, ck$feed, function(v)
 round(c(n = length(v), Mean = mean(v), SD = sd(v)), 1))), caption = "Berat per pakan (gram)")
 ```
 
